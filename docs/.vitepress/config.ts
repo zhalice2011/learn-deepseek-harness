@@ -18,7 +18,7 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '课程', link: '/lessons/s01' },
-      { text: 'GitHub', link: 'https://github.com/your-repo/learn-deepseek-harness' },
+      { text: 'GitHub', link: 'https://github.com/zhalice2011/learn-deepseek-harness' },
     ],
 
     sidebar: {
@@ -59,7 +59,7 @@ export default defineConfig({
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/your-repo/learn-deepseek-harness' },
+      { icon: 'github', link: 'https://github.com/zhalice2011/learn-deepseek-harness' },
     ],
 
     outline: {
