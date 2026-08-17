@@ -1,0 +1,39 @@
+{
+  "name": "learn-deepseek-harness",
+  "version": "0.1.0",
+  "description": "插件化 agent 平台架构学习项目 — 用插件组合出一整个可替换的 agent 平台",
+  "type": "module",
+  "scripts": {
+    "s01": "tsx s01_cordis_primer/code.ts",
+    "s02": "tsx s02_plugin_model/code.ts",
+    "s03": "tsx s03_profile_bundle/code.ts",
+    "s04": "tsx s04_session_log/code.ts",
+    "s05": "tsx s05_agent_loop/code.ts",
+    "s06": "tsx s06_capability_seam/code.ts",
+    "s07": "tsx s07_tool_pipeline/code.ts",
+    "s08": "tsx s08_system_prompt/code.ts",
+    "s09": "tsx s09_llm_adapter/code.ts",
+    "s10": "tsx s10_execution_world/code.ts",
+    "s11": "tsx s11_compaction/code.ts",
+    "s12": "tsx s12_subagent/code.ts",
+    "s13": "tsx s13_preset_composition/code.ts",
+    "s14": "tsx s14_hooks_events/code.ts",
+    "s15": "tsx s15_self_modification/code.ts",
+    "s16": "tsx s16_multi_runtime/code.ts",
+    "s17": "tsx s17_comprehensive/code.ts",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "dependencies": {
+    "tsx": "^4.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitepress": "^1.6.4"
+  },
+  "engines": {
+    "node": "^22.19 || >=24"
+  }
+}
